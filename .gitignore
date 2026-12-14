@@ -1,0 +1,9 @@
+
+*.pyc
+.venv/
+venv/
+data/
+*.model
+*.vocab
+__pycache__/
+checkpoints/

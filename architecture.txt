@@ -1,0 +1,21 @@
+
+nanoLLM/
+│
+├── data/
+│   ├── raw/
+│   └── tokenized/
+│
+├── tokenizer/
+│   ├── spm_unigram.model
+│   └── spm_unigram.vocab
+│
+├── checkpoints/
+│   └── best_model.weights.h5
+│
+├── model.py
+├── prepare_data.py
+├── train.py
+├── train_model.py
+├── train_tokenizer.py
+├── main.py
+└── generate.py          
